@@ -33,4 +33,8 @@ button.addEventListener("click", () => {
       document.body.style.backgroundColor = "#333";
       message.textContent = "Please enter sunny, rainy, or cloudy!";
   }
+
+  //clear the text input after handling 
+  input.value = "";
+  
 });
